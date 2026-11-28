@@ -38,7 +38,7 @@ input, select, textarea { font: inherit; color: var(--text); }
   height: 52px; flex: none; display: flex; align-items: center; gap: 24px; padding: 0 18px;
   border-bottom: 1px solid var(--line); background: rgba(7, 11, 20, 0.85); backdrop-filter: blur(8px);
 }
-.brand { display: flex; align-items: center; gap: 10px; font-size: 19px; letter-spacing: 0.3px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 19px; letter-spacing: 0.02em; }
 .brand b { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .tabs { display: flex; gap: 4px; background: var(--bg2); padding: 4px; border-radius: 10px; border: 1px solid var(--line); }
 .tabs button { background: none; border: 0; padding: 6px 14px; border-radius: 7px; color: var(--muted); font-weight: 500; }
@@ -175,12 +175,12 @@ input, select, textarea { font: inherit; color: var(--text); }
 .bar { height: 4px; background: #1f2a42; border-radius: 3px; margin: 4px 0 5px; overflow: hidden; }
 .bar span { display: block; height: 100%; background: linear-gradient(90deg, #14b8a6, #3b82f6); }
 .reasons { display: flex; flex-wrap: wrap; gap: 3px; }
-.reason { font-size: 10.5px; padding: 1px 6px; border-radius: 5px; background: #1b2742; color: #c3cee2; max-width: 100%; }
+.reason { font-size: 0.75rem; padding: 1px 6px; border-radius: 5px; background: #1b2742; color: #c3cee2; max-width: 100%; }
 .reason.pool { background: rgba(94, 234, 212, 0.12); color: #99f6e4; }
 .reason.scout { background: rgba(96, 165, 250, 0.14); color: #bfdbfe; }
 .reason.fearless { background: rgba(251, 191, 36, 0.13); color: #fde68a; }
 .reason.penalty { background: rgba(239, 68, 68, 0.14); color: #fecaca; }
-.role-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.6px; padding: 1px 6px; border-radius: 5px; background: #22304d; color: #a5b4cf; }
+.role-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; padding: 1px 6px; border-radius: 5px; background: #22304d; color: #a5b4cf; }
 .role-tag.wide { width: 78px; text-align: center; flex: none; padding: 4px 0; font-size: 11px; }
 .role-tag.scout { background: rgba(96, 165, 250, 0.16); color: #bfdbfe; }
 

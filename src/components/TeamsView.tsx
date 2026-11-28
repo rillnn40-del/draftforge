@@ -17,13 +17,17 @@ export function TeamsView({ state, update }: { state: AppState; update: Update }
     update((s) => ({ ...s, teams: { ...s.teams, [k]: fn(s.teams[k]) } }));
 
   const onImport = async (f: File) => {
+    const fail = () => flash('Import failed: not a DraftForge JSON file');
     try {
       const parsed = validate(JSON.parse(await f.text()));
-      if (!parsed) throw new Error('bad shape');
+      if (!parsed) {
+        fail();
+        return;
+      }
       update(() => parsed);
       flash(`Imported ${f.name}`);
     } catch {
-      flash('Import failed: not a DraftForge JSON file');
+      fail();
     }
   };
 

@@ -55,11 +55,16 @@ Vite + React 18 + TypeScript, no runtime dependencies beyond React, and plain CS
 
 ## JetBrains tools used
 
-> _Placeholder: to be completed by the author after using WebStorm / Junie on this project._
+- **JetBrains WebStorm (2026.3):** Used to open the project, run full-project Code Inspections and Problems analysis across TypeScript, React, HTML, and CSS, and verify builds.
+- **JetBrains Air & Junie:** Used Junie inside JetBrains Air to act on inspection findings and tighten code quality and dependency hygiene:
+  - Refactored `onImport` in `src/components/TeamsView.tsx` to eliminate the local throw/catch pattern flagged by inspections.
+  - Replaced subpixel CSS typography values with relative units (`em`/`rem`) in `src/styles.css`.
+  - Normalized the favicon reference in `index.html`.
+  - Upgraded `vite` from `^5.4.11` to `^6.4.6` in `package.json` / `package-lock.json` and verified the production TypeScript check and Vite bundle (`dist/`).
 
 ## Built with
 
-`typescript` · `react` · `vite` · `css` · `riot-data-dragon` · `localstorage`
+`typescript` · `react` · `vite` · `css` · `riot-data-dragon` · `localstorage` · `webstorm` · `junie`
 
 ## Legal
 
